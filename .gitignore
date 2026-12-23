@@ -1,0 +1,12 @@
+# Ключи подписи не публикуются никогда
+*.jks
+*.keystore
+android/build/
+android/test/out/
+node_modules/
+package-lock.json
+*.apk
+*.zip
+.idea/
+.vscode/
+.DS_Store
